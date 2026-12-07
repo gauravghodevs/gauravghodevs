@@ -1,12 +1,3 @@
-# Gaurav Ghodage
-AVAILABLE FOR 24-HOUR DEVOPS EMERGENCY FIXES & 48-HOUR DEVSECOPS SPRINTS
-
-Broken CI/CD, Terraform state lock, or crashing Kubernetes pods? Fixed in 24 hours.
-
-Need enterprise security compliance? Full 6-stage DevSecOps pipeline (Trivy + SBOM + Argo CD) deployed in 48 hours.
-
-👉 Book Immediate Triage & Sprint Here: https://topmate.io/gaurav_ghodage/
-
 ### DevOps Engineer · Kubernetes · AWS
 
 **Building reliable infrastructure, safer deployments, and automation for distributed systems.**
